@@ -1,0 +1,15 @@
+It’s very difficult to have best and cheap at the same time. The keyboard is the accessory that Is used for working as well as for playing games. So everybody wants it. In the vast market, it becomes difficult to find the needle in the stack of hay and have something that suits your budget and fulfill all your needs. Now you can find the best budget mechanical keyboard for your PC. Keyboard becomes very important after sitting on your desk. When it comes, working for a long time on the computer then the quality of keyboard matters a lot. Most of the keyboards are rubber domes that don’t bear the user’s keystrokes but some make use of mechanical switches. They are quite expensive than the normal one. Why these mechanical keyboards are best here are some of the reasons why you select mechanical keyboards. 
+
+Keyboard Keys-When you try a mechanical keyboard for the first time you will never go back to the typical rubber dome. Better key feel refers to the characteristic such as the speed with which the key returns to its normal position. This provides resistance to the fingers. Mechanical keyboard keys return to its normal position faster as compared to the typical one. On the other hand, rubber dome keyboards give a mushy feeling. Its resistance is not linear. Mechanical keyboards are mostly made for gaming and gamers. The [best budget mechanical keyboards](https://ebestpicks.com/best-cheap-mechanical-keyboards/) fulfill all your needs. Mechanical keyboards are louder than rubber dome keyboard.
+
+Durability of Keys-The advantage of mechanical keyboards is its durability. It has a long life as compared to all other keyboard technologies. Durability comes down to the design, where switches are entirely made up of metals and most use metal on metal contact. As a result, the mechanical keyboard can stand up to 50 million key presses and more. On the other hand, the typical keyboard can give you 10 million key presses. The rubber used in rubber dome keyboard degrades with time which results in sticky keys and other issues.
+
+Maintenance- Maintenance can take the keyboard long life, but it seems quite difficult in typical keyboards. Rubber attracts dirt if it is aged and becomes sticky. They also use key attachment methods which are not maintenance friendly. That means the key needs to rest in the proper place so a small piece of metal is used to keep the key attached. While on the other hand mechanical keyboards let you remove each individual key. The area between them is flat plastic so the keys are self -contained. The key can be re-attached and the cleaning becomes easy.
+
+Some of the best budget mechanical keyboards that you must try are: 
+•	Corsair strafe mechanical gaming keyboard
+•	Razor Blackwidow ultimate keyboard
+•	Corsair vengeance K65
+•	Logitech G410 atlas spectrum keyboard
+
+Mechanical keyboards are not cheap but the cost is justified as it has abovementioned qualities. Everyone will not appreciate mechanical keyboards just by reading or listening to them, but using it will never make them go back for the typical one. 
